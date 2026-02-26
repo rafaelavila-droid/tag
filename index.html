@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página com ícone flutuante</title>
+
+    <style>
+        .container-icone {
+            width: 80px;           /* Tamanho do ícone */
+            height: 80px;          /* Tamanho do ícone */
+            border-radius: 50%;    /* Torna a div redonda */
+            overflow: hidden;      /* Esconde o que sai da borda */
+            display: flex;         /* Centraliza a imagem internamente */
+            justify-content: center;
+            align-items: center;
+            border: 2px solid #fd0101; /* Borda vermelha */
+            position: fixed;
+            bottom: 20px;          /* Distância do fundo */
+            right: 20px;           /* Distância da direita */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra suave */
+            cursor: pointer;        /* Indica que é clicável */
+            transition: transform 0.3s ease; /* Animação suave */
+            z-index: 1000;          /* Fica acima de outros elementos */
+        }
+
+        .container-icone:hover {
+            transform: scale(1.1);  /* Efeito de zoom ao passar o mouse */
+        }
+
+        .container-icone img {
+            width: 100%;           /* Imagem preenche a largura da div */
+            height: 100%;          /* Imagem preenche a altura da div */
+            object-fit: cover;     /* Ajusta a imagem sem distorcer */
+        }
+
+        /* Estilos adicionais para o conteúdo */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding-bottom: 100px; /* Espaço para não ficar atrás do ícone */
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="color:red">Olá, mundo</h1>
+    <p>Bem-vindo à minha página!</p>
+
+    <h2 style="color:#fd0101">Seção 1</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+    <h3 style="color:red">Seção 2</h3>
+    <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+
+    <h4 style="color:red">Seção 3</h4>
+    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+
+    <h5 style="color:red">Seção 4</h5>
+    <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+
+    <!-- Ícone flutuante -->
+    <div class="container-icone">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzquIyhrp2QKy_ErjllX80kzFwHD0I92xFcQ&s" alt="Ícone de praia">
+    </div>
+
+</body>
+</html>
